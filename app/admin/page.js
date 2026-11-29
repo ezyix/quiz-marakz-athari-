@@ -494,17 +494,19 @@ async function createAnswerKeyPdf(questions) {
 		const pageQuestions = questions.slice(startIndex, startIndex + questionsPerPage);
 		const { context } = page;
 
-		context.font = "700 20px 'DM Sans', 'Noto Serif Malayalam', 'Manjari', sans-serif";
-		context.fillStyle = "#18324a";
-		context.textAlign = "center";
-		context.fillText("Answer Key", pageWidth / 2, margin + 20);
-		context.textAlign = "left";
-		context.strokeStyle = "#cbdff0";
-		context.lineWidth = 0.8;
-		context.beginPath();
-		context.moveTo(margin, cardTop - 5);
-		context.lineTo(pageWidth - margin, cardTop - 5);
-		context.stroke();
+		if (startIndex === 0) {
+			context.font = "700 20px 'DM Sans', 'Noto Serif Malayalam', 'Manjari', sans-serif";
+			context.fillStyle = "#18324a";
+			context.textAlign = "center";
+			context.fillText("ANSWER KEY", pageWidth / 2, margin + 20);
+			context.textAlign = "left";
+			context.strokeStyle = "#cbdff0";
+			context.lineWidth = 0.8;
+			context.beginPath();
+			context.moveTo(margin, cardTop - 5);
+			context.lineTo(pageWidth - margin, cardTop - 5);
+			context.stroke();
+		}
 
 		pageQuestions.forEach((item, pageIndex) => {
 			const cardX = margin;
