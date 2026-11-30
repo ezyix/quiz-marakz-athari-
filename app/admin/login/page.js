@@ -59,10 +59,16 @@ export default function AdminLoginPage() {
         <Image src="/logo.png" alt="logo" width="43" height="50" style={{ marginRight: "5px" }} /><Image src="/brand name.png" alt="Al Markazul Athari" width="130" height="40" />
                 </div>
       </div>
+      <br/>
+
+      <div className="admin-login-switch" role="group" aria-label="Admin sign in">
+        <span>Admin</span>
+        <span aria-current="page">Sign in</span>
+      </div>
        
       <div className="admin-login-card">
-        <h1>Admin sign in</h1>
-        <p className="admin-login-copy">Access the live quiz dashboard.</p>
+        <h1>Welcome back</h1>
+        <p className="admin-login-copy">Sign in to your live dashboard</p>
 
         <form onSubmit={handleLogin} className="admin-login-form">
           <label htmlFor="admin-email">Email address</label>
