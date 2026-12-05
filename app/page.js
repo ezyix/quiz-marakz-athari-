@@ -13,7 +13,7 @@ import {
   parsePhoneNumberFromString,
 } from "libphonenumber-js";
 
-const studyMaterialDeadline = new Date("2026-12-06T10:00:00+05:30").getTime();
+const studyMaterialDeadline = new Date("2026-12-06T07:00:00+05:30").getTime();
 
 const primaryPhoneRegions = {
   "1": "US",
@@ -437,7 +437,7 @@ export default function LoadingPage() {
                 <rect x="4" y="7" width="24" height="21" rx="4" />
                 <path d="M10 3v8M22 3v8M4 14h24M10 19h.01M16 19h.01M22 19h.01M10 24h.01M16 24h.01" />
               </svg>
-              <span>ONLINE - 06 December 2026 at 10:00 AM</span>
+              <span>ONLINE - 06 December 2026 at 07:00 AM</span>
               <span className="study-deadline-rule" aria-hidden="true" />
             </p>
           </div>
