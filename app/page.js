@@ -422,11 +422,7 @@ export default function LoadingPage() {
               {studyToastMessage}
             </div>
           )}
-          <p className="study-eyebrow">.</p>
-          <h1>.</h1>
-          <p className="study-intro">
-          .
-          </p>
+        
 
           <div className="study-countdown" aria-live="polite">
             <p className="study-countdown-label">
@@ -434,7 +430,7 @@ export default function LoadingPage() {
                 <circle cx="24" cy="24" r="19" />
                 <path d="M24 13v12l9 5" />
               </svg>
-              <span>.</span>
+              
             </p>
             {remainingSeconds === null ? (
               <p className="study-countdown-value">Loading timer…</p>
@@ -489,9 +485,7 @@ export default function LoadingPage() {
           </div>
 
           {remainingSeconds === 0 ? (
-            <div className="study-expired" >
-            .
-            </div>
+            
           ) : (
             <div className="study-viewer-shell">
               {captureGuardActive && (
