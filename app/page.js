@@ -484,21 +484,7 @@ export default function LoadingPage() {
             </p>
           </div>
 
-          {remainingSeconds === 0 ? (
-            
-          ) : (
-            <div className="study-viewer-shell">
-              {captureGuardActive && (
-                <div className="study-capture-guard" role="status">
-                  Study material hidden
-                </div>
-              )}
-              <StudyPdfViewer />
-              <div className="study-watermark" aria-hidden="true">
-                AL-MARKAZUL-ATHARI · STUDY MATERIAL
-              </div>
-            </div>
-          )}
+        
           {remainingSeconds !== 0 && (
             <div className="study-download-section">
               <a
